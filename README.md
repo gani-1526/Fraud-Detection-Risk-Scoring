@@ -1,5 +1,5 @@
-# Fraud Detection using Machine Learning
 
+# Fraud Detection using Machine Learning
 This project builds a machine learning model to detect fraudulent financial transactions. The main challenge is that fraud is very rare (about 0.13% of all transactions), so a model that predicts "not fraud" for everything would still be 99.87% accurate. Because of this, the project focuses on recall, precision and PR-AUC instead of accuracy.
 
 The final model is an XGBoost classifier tuned with Optuna. It catches **95.7% of fraud** on a test set.
@@ -141,3 +141,7 @@ fraud-detection/
 **Akhil Ravipati**  
 Final Year B.Tech, Civil Engineering  
 Indian Institute of Technology (IIT) Guwahati
+=======
+# Fraud-Detection
+Machine Learning based Fraud Detection System
+
