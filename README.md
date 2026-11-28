@@ -138,8 +138,8 @@ fraud-detection/
 
 ## Author
 
-**Akhil Ravipati**  
-Final Year B.Tech, Civil Engineering  
+**Kusireddy Sri Durga Siva Ganesh**  
+Final Year B.Tech, Computer Science and Engineering  
 Indian Institute of Technology (IIT) Guwahati
 =======
 # Fraud-Detection
